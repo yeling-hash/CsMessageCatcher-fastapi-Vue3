@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+
+# --- SQLite ---
+*.db
+
+# --- Frontend ---
+frontend/node_modules/
+frontend/dist/
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Environment (contains API keys) ---
+backend/.env
+
+# --- Claude Code ---
+.claude/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
